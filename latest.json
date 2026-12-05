@@ -1,11 +1,13 @@
 {
-  "note": "Current Dictation Fast test build per platform; the app shows 'New version' when its own build differs.",
+  "note": "Current Dictation Fast test build per platform; the app shows 'New version' when its own build differs. Builds from 2026-12-05 on also compare builtAt (the build's commit date) and stay quiet when they are newer.",
   "windows": {
     "commit": "103f08eb6fa78949a45a7655bf82527357101e0b",
+    "builtAt": "2026-10-28T19:48:32+02:00",
     "url": "https://drive.google.com/drive/folders/1sBeBYt30QW89eEc5uwb2yWYdHKnIZij5"
   },
   "mac": {
     "commit": "d62189679e8b13cbbc7b8fe89952009e879c1fe0",
+    "builtAt": "2026-10-01T21:43:37+03:00",
     "url": "https://drive.google.com/drive/folders/1sBeBYt30QW89eEc5uwb2yWYdHKnIZij5"
   }
 }
